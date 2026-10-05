@@ -11,16 +11,17 @@ export interface IHistoryGame {
     title: string,
     titleAccent?: string,
     subtitle: string,
-    sections: IImgAndLabelSection[],
+    sections: IHistorySection[],
 }
 
-export interface IImgAndLabelSection {
+export interface IHistorySection {
+    title: string,
     description: string,
     img: string,
 }
 
-export interface IGameShowSlide extends IImgAndLabelSection {
-    title: string,
+export interface IGameShowSlide {
+    img: string,
 }
 
 export interface IGamePreviewSlidesArea{
@@ -48,9 +49,9 @@ export interface IPersonsGame {
      */
     class: string,
     /**
-     * raridade do personagem no jogo (Ex: Rank S, 5 estrelas, etc...). Tipo imagem
+     * raridade do personagem no jogo
      */
-    rarity: string,
+    rarity: number,
     /**
      * atributo principal do personagem (Ex: fogo, gelo, etc...)
      */

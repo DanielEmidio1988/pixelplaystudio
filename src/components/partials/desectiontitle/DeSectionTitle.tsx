@@ -3,11 +3,12 @@ import { colors } from "../../../layout/theme"
 import { IDeSectionTitle } from "./DeSectionTitle.types";
 
 
-export default function DeSectionTitle({ label, accent, description, accentFirst }: IDeSectionTitle) {
+export default function DeSectionTitle({ label, accent, description, accentFirst, size }: IDeSectionTitle) {
+
   return (
     <Stack gap={1}>
       <Typography
-        variant="h2"
+        variant={size === "medium" ? "h4" : "h2"}
         sx={{ textShadow: `0 0 20px ${colors.glowPrimary}`, textTransform: "uppercase" }}
       >
         {accentFirst ? (

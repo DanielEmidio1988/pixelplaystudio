@@ -3,4 +3,5 @@ export interface IDeSectionTitle {
   accent?: string;
   description?: string;
   accentFirst?: boolean;
+  size?: | "large" | "medium";
 }

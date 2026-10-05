@@ -12,4 +12,5 @@ export interface IDeGameCardProps {
   colSpan?: number;
   rowSpan?: number;
   layoutBtn: LayoutBtn,
+  page?: | "aethercore" |  "lumina" | "twilight-nexus" | "wasteland-riders" | "/";
 }

@@ -7,8 +7,11 @@ import DeEventsSection from "../../components/partials/deeventssection/DeEventsS
 import { IBannerItem } from "../../components/partials/deherobanner/DeHeroBanner.types";
 
 import heroBackground from "../../assets/gallery/homepage/herobannerhome_aethercore.png";
+import { useNavigate } from "react-router-dom";
 
 export function HomePage() {
+
+    const navigation = useNavigate();
 
     const banners: IBannerItem[] = [{
         img: heroBackground,
@@ -18,7 +21,7 @@ export function HomePage() {
         description: "O Loop Zero começou! Enfrente simulações corrompidas por Host Zero/9.",
         action: [
             {
-                action: () => {},
+                action: () => navigation("aethercore"),
                 label: "Jogar Agora",
             },
             {

@@ -3,6 +3,7 @@ import { Box, Card, CardMedia, Typography } from "@mui/material";
 import { colors } from "../../../../layout/theme";
 import { IDeGameCardProps } from "./DeGameCard.types";
 import { DeBtn } from "../../debtn/DeBtn";
+import { useNavigate } from "react-router-dom";
 
 
 export default function DeGameCard({
@@ -13,7 +14,10 @@ export default function DeGameCard({
   ctaLabel,
   layoutBtn,
   accentColor = colors.secondary,
+  page = "/",
 }: IDeGameCardProps) {
+  const navigation = useNavigate()
+
   const isLarge = variant === "large";
   const isMedium = variant === "medium";
   const isSmall = variant === "small";
@@ -108,7 +112,7 @@ export default function DeGameCard({
           layoutBtn={layoutBtn}
           size={variant}
           label={ctaLabel}
-          action={() => { }}
+          action={() => navigation(`jogos/${page}`)}
           {...isSmall && { 
             uppercase: true,
             underline: true,
