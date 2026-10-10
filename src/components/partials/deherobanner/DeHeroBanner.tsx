@@ -263,7 +263,6 @@ export default function DeHeroBanner({
 
                 "& .swiper": {
                     width: "100%",
-                    minHeight: 800,
                 },
 
                 "& .swiper-slide": {

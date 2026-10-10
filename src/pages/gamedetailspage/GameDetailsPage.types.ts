@@ -61,3 +61,10 @@ export interface IPersonsGame {
      */
     description: string,
 }
+
+export enum PageGame {
+    twilightnexus = "twilightnexus",
+    rift = "rift",
+    aethercore = "aethercore",
+    lumina = "lumina"
+}

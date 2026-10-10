@@ -2,8 +2,8 @@ import { Grid } from "@mui/material";
 import DeHeroBanner from "../../components/partials/deherobanner/DeHeroBanner";
 import { IBannerItem } from "../../components/partials/deherobanner/DeHeroBanner.types";
 import heroBackground from "../../assets/gallery/gamespage/banner.png"
-import { Portfolio } from "./components/portfolio/Portfolio";
 import DeNewsSection from "../../components/partials/denewssection/DeNewsSection";
+import DeGamesSection from "../../components/partials/degamesection/DeGameSection";
 
 export function GamesPage() {
 
@@ -15,11 +15,15 @@ export function GamesPage() {
     }];
 
     return (
-        <Grid component="main" container size={12}>
+        <Grid 
+            component="main" 
+            container 
+            size={12}
+        >
             <DeHeroBanner
                 banners={banners}
             />
-            <Portfolio />
+            <DeGamesSection />
             <DeNewsSection />
         </Grid>
     )

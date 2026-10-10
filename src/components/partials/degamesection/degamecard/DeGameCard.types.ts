@@ -1,16 +1,9 @@
-import { LayoutBtn } from "../../debtn/DeBtn.types";
-
-export type GameCardVariant = "large" | "medium" | "small";
+import { PageGame } from "../../../../pages/gamedetailspage/GameDetailsPage.types";
 
 export interface IDeGameCardProps {
   title: string;
-  genre?: string;
+  description: string;
   image: string;
-  variant: GameCardVariant;
-  ctaLabel: string;
-  accentColor?: string;
-  colSpan?: number;
-  rowSpan?: number;
-  layoutBtn: LayoutBtn,
-  page?: | "aethercore" |  "lumina" | "twilight-nexus" | "wasteland-riders" | "/";
+  icon: string;
+  page: PageGame;
 }

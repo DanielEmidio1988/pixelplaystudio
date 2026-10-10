@@ -9,7 +9,7 @@ import { DeGuardianRouter } from "../partials/deguardianrouter/DeGuardianRouter"
 export const routesMap = {
     home: "/",
     games: "/nossos-jogos",
-    gameDetails: "/jogos/:gameId",
+    gameDetails: "/nossos-jogos/:gameId",
     about: "/sobre-nos",
     loja: "/loja",
     blog: "/blog",
@@ -18,8 +18,8 @@ export const routesMap = {
 export const validGames = [
     "aethercore",
     "lumina",
-    "twilight-nexus",
-    "wasteland-riders",
+    "twilightnexus",
+    "rift",
 ] as const;
 
 export type GameSlug = typeof validGames[number];

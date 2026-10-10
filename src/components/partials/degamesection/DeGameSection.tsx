@@ -2,18 +2,52 @@ import { Box, Container, Divider, Grid, Stack } from "@mui/material";
 import DeGameCard from "./degamecard/DeGameCard";
 import DeSectionTitle from "../desectiontitle/DeSectionTitle";
 import { colors } from "../../../layout/theme";
-import { gameAethercore, gameLumina, gameTwilightNexus, gameWasteland } from "../../../layout/theme/images";
+import {
+  gameAethercore,
+  gameLumina,
+  gameTwilightNexus,
+  gameRift,
+  gameAethercoreIcon,
+  gameLuminaIcon,
+  gameTwilightNexusIcon,
+  gameRiftIcon,
+} from "../../../layout/theme/images";
 import { IDeGameCardProps } from "./degamecard/DeGameCard.types";
-
+import { PageGame } from "../../../pages/gamedetailspage/GameDetailsPage.types";
 
 const games: IDeGameCardProps[] = [
-  { title: "Twilight Nexus", genre: "RPG de Ação", image: gameTwilightNexus, variant: "large" as const, ctaLabel: "Baixar Agora", accentColor: colors.secondary, layoutBtn: "light" },
-  { title: "Aethercore", image: gameAethercore, variant: "medium" as const, ctaLabel: "Saiba mais", accentColor: colors.primary, layoutBtn: "default", page: "aethercore" },
-  { title: "Lumina", genre: "Aventura Puzzle", image: gameLumina, variant: "small" as const, ctaLabel: "Detalhes", accentColor: colors.white, layoutBtn: "default" },
-  { title: "Wasteland Riders", genre: "Corrida MMO", image: gameWasteland, variant: "small" as const, ctaLabel: "Detalhes", accentColor: colors.white, layoutBtn: "light" },
+  {
+    title: "Twilight Nexus",
+    description: "Explore terras além do horizonte e descubra os segredos do Nexus",
+    image: gameTwilightNexus,
+    icon: gameTwilightNexusIcon,
+    page: PageGame.twilightnexus
+  },
+  {
+    title: "Aethercore",
+    description: "O mundo que a humanidade construiu agora quer sobreviver sem ela",
+    image: gameAethercore,
+    icon: gameAethercoreIcon,
+    page: PageGame.aethercore
+  },
+  {
+    title: "Lumina",
+    description: "Encare uma jornada e salve o mundo do Rei Demonio",
+    image: gameLumina,
+    icon: gameLuminaIcon,
+    page: PageGame.lumina
+  },
+  {
+    title: "Rift",
+    description: "Explore uma cidade repleta de mistérios, enfrente ameaças sobrenaturais",
+    image: gameRift,
+    icon: gameRiftIcon,
+    page: PageGame.rift
+  },
 ];
 
 export default function DeGamesSection() {
+
   return (
     <Grid
       container
@@ -55,32 +89,21 @@ export default function DeGamesSection() {
             />
           </Box>
 
-          {/* Bento grid */}
+          {/* Game grid */}
           <Grid container size={12} spacing={1}>
-            {/* Large card — spans 2 rows on desktop */}
-            <Grid size={{ xs: 12, md: 6 }} sx={{ display: "flex" }}>
-              <Box sx={{ width: "100%", }}>
-                <DeGameCard {...games[0]} />
-              </Box>
-            </Grid>
-
-            {/* Right column stacked */}
-            <Grid
-              size={{ xs: 12, md: 6 }}
-              container
-              spacing={1}
-              alignContent="flex-start"
-            >
-              <Grid size={12}>
-                <DeGameCard {...games[1]} />
-              </Grid>
-              <Grid size={{ xs: 12, md: 6 }}>
-                <DeGameCard {...games[2]} />
-              </Grid>
-              <Grid size={{ xs: 12, md: 6 }}>
-                <DeGameCard {...games[3]} />
-              </Grid>
-            </Grid>
+            {games.map((game, index) => {
+              return (
+                <Grid 
+                  key={index}
+                  size={{ 
+                    xs: 12, 
+                    md: 6 
+                  }} 
+                >
+                    <DeGameCard {...game} />
+                </Grid>
+              )
+            })}
           </Grid>
         </Stack>
       </Container>

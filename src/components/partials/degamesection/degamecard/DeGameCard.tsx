@@ -1,125 +1,121 @@
-import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { Box, Card, CardMedia, Typography } from "@mui/material";
 import { colors } from "../../../../layout/theme";
 import { IDeGameCardProps } from "./DeGameCard.types";
-import { DeBtn } from "../../debtn/DeBtn";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
+import { routesMap } from "../../../routercomponent/Routes";
 
 
 export default function DeGameCard({
   title,
-  genre,
+  description,
   image,
-  variant,
-  ctaLabel,
-  layoutBtn,
-  accentColor = colors.secondary,
-  page = "/",
+  icon,
+  page,
 }: IDeGameCardProps) {
-  const navigation = useNavigate()
+  const navigation = useNavigate();
+  const location = useLocation();
 
-  const isLarge = variant === "large";
-  const isMedium = variant === "medium";
-  const isSmall = variant === "small";
+  const handleCardClick = () => {
+    const isNossosJogos = location.pathname.includes(routesMap.games);
 
-  const padding = isLarge ? 5 : isMedium ? 4 : 3;
-  const titleVariant = isLarge ? "h3" : isMedium ? "h4" : "h5";
+    if (isNossosJogos) {
+      navigation(page);
+    } else {
+      navigation(`${routesMap.games}/${page}`);
+    }
+  };
 
   return (
-    <Card
+    <Box
+      component="article"
       sx={{
-        position: "relative",
-        height: isLarge ? 400 : 196,
-        overflow: "hidden",
-        borderColor: colors.borderStrong,
-        boxShadow: "0 25px 50px -12px rgba(0,0,0,0.25)",
+        width: "100%",
       }}
     >
-      <CardMedia
-        component="img"
-        image={image}
-        alt={title}
-        sx={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
-      />
-
-      {/* gradient overlay */}
-      <Box
-        aria-hidden
+      <Card
         sx={{
-          position: "absolute",
-          inset: 0,
-          background: "linear-gradient(to top, rgba(13,13,22,0.9) 0%, rgba(13,13,22,0.2) 50%, transparent 100%)",
+          position: "relative",
+          height: "64vh",
+          overflow: "hidden",
+          borderColor: colors.borderStrong,
+          boxShadow: "0 25px 50px -12px rgba(0,0,0,0.25)",
+          display: {
+            xs: "none",
+            md: "block",
+          },
+          cursor: "pointer",
         }}
-      />
-
-      {/* content */}
-      <Box
-        sx={{
-          position: "absolute",
-          bottom: 0,
-          left: 0,
-          right: 0,
-          p: padding,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "flex-start",
-          gap: 0,
-        }}
+        onClick={
+          () => handleCardClick()
+        }
       >
-        {isLarge && (
-          <Typography
-            variant="overline"
-            sx={{
-              color: accentColor,
-              textShadow: `0 0 20px ${accentColor}cc`,
-              letterSpacing: "0.225em",
-              marginBottom: 0,
-            }}
-          >
-            {genre}
-          </Typography>
-        )}
-
-
-        <Typography
-          variant={titleVariant}
+        <CardMedia
+          component="img"
+          image={image}
+          alt={title}
           sx={{
-            color: colors.textPrimary,
-            textShadow: `0 0 20px ${colors.glowPrimary}`,
-            mb: isLarge ? 2 : 1,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
           }}
-        >
-          {title}
-        </Typography>
+        />
 
-        {isSmall && (
+        {/* gradient overlay */}
+        <Box
+          aria-hidden
+          sx={{
+            position: "absolute",
+            inset: 0,
+            background: "linear-gradient(to top, rgba(13,13,22,0.9) 0%, rgba(13,13,22,0.2) 50%, transparent 100%)",
+          }}
+        />
+      </Card>
+
+      {/* Icon / description */}
+      <Box
+        sx={{
+          width: "100%",
+          p: 2,
+          display: "flex",
+          alignItems: "center",
+          gap: 2,
+        }}
+        onClick={
+          () => handleCardClick()
+        }
+      >
+        <Box
+          component="img"
+          src={icon}
+          sx={{
+            border: `1px solid ${colors.border}`,
+            width: "60px",
+            height: "60px",
+            objectFit: "cover",
+            borderRadius: "12px",
+            cursor: "pointer",
+          }}
+        />
+        <Box>
           <Typography
+            component="p"
             variant="body2"
-            fontWeight="light"
+            fontWeight="bold"
+          >
+            {title}
+          </Typography>
+          <Typography
+            component="p"
+            variant="body2"
             sx={{
-              color: accentColor,
-              textShadow: `0 0 20px ${accentColor}cc`,
-              // marginBottom: "8px"
+              fontSize: "0.8rem",
+              mt: 0.5,
             }}
           >
-            {genre}
+            {description}
           </Typography>
-        )}
-
-
-        <DeBtn
-          variant={isLarge ? `contained` : `text`}
-          layoutBtn={layoutBtn}
-          size={variant}
-          label={ctaLabel}
-          action={() => navigation(`jogos/${page}`)}
-          {...isSmall && { 
-            uppercase: true,
-            underline: true,
-          }}
-          {...isMedium && { endIcon: (<ArrowForwardIcon sx={{ color: colors.primary, fontSize: 16 }} />) }}
-        />
+        </Box>
       </Box>
-    </Card>
+    </Box>
   );
 }
