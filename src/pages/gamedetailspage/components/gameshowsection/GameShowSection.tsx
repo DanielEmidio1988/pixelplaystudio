@@ -1,11 +1,15 @@
-import { Box, Grid, Typography, Container } from "@mui/material";
+import { Box, Grid, Container, Dialog, IconButton } from "@mui/material";
+import CloseIcon from "@mui/icons-material/Close";
 import { IGameShowSectionProps } from "./GameShowSection.types";
 import DeSectionTitle from "../../../../components/partials/desectiontitle/DeSectionTitle";
 import { colors } from "../../../../layout/theme";
+import { useState } from "react";
+import { DeBtn } from "../../../../components/partials/debtn/DeBtn";
 
 export function GameShowSection(props: IGameShowSectionProps) {
-    const heightImg = 420;
-    const smallImageHeight = (heightImg - 8) / 2;
+    const [openGS, setOpenGS] = useState<boolean>(false);
+    const heightImg: number = 420;
+    const smallImageHeight: number = (heightImg - 8) / 2;
 
     return (
         <Grid
@@ -17,10 +21,97 @@ export function GameShowSection(props: IGameShowSectionProps) {
                 py: 8,
             }}
         >
-            <Container 
-                maxWidth="lg" 
-                sx={{ 
-                    px: { xs: 3, md: 6 } 
+            <Dialog
+                open={openGS}
+                onClose={() => setOpenGS(false)}
+                maxWidth="md"
+                fullWidth
+                sx={{
+                    "& .MuiDialog-paper": {
+                        backgroundColor: colors.surface,
+                    }
+                }}
+            >
+                <Grid
+                    size={12}
+                    sx={{
+                        height: "100%",      
+                        backgroundColor: colors.surface,
+                        backdropFilter: "blur(6px)",
+                        padding: "8vh 0",
+                        position: "relative",
+                    }}
+                >
+
+                    <IconButton
+                        aria-label="close"
+                        onClick={() => setOpenGS(false)}
+                        sx={{
+                            position: "absolute",
+                            right: 24,
+                            top: 12,
+                            color: colors.white,
+                            border: `1px solid ${colors.borderStrong}`,
+                            borderRadius: "8px",
+                            zIndex: 10,
+
+                            "&:hover": {
+                                backgroundColor: "rgba(255, 255, 255, 0.08)",
+                                borderColor: colors.white,
+                            },
+                        }}
+                    >
+                        <CloseIcon
+                            sx={{
+                                fontSize: "1rem",
+                                fontWeight: "bold",
+                            }}
+                        />
+                    </IconButton>
+
+                    <Box
+                        sx={{
+                            width: "100%",
+                            height: "72vh",
+                            overflow: "auto",
+                        }}
+                    >
+                        <Container
+                            maxWidth="lg"
+                            sx={{
+                                px: { xs: 3, md: 6 },
+
+                            }}
+                        >
+                            <Box
+                                sx={{
+                                    display: "flex",
+                                    flexDirection: "column",
+                                    gap: 3, 
+                                }}
+                            >
+                                {props.gameshow.slides.map((game, index) => {
+                                    return (
+                                        <Box
+                                            key={index}
+                                            component="img"
+                                            src={game.img}
+                                            sx={{
+                                                width: "100%",
+                                                borderRadius: "12px",
+                                            }}
+                                        />
+                                    )
+                                })}
+                            </Box>
+                        </Container>
+                    </Box>
+                </Grid>
+            </Dialog>
+            <Container
+                maxWidth="lg"
+                sx={{
+                    px: { xs: 3, md: 6 }
                 }}
             >
                 <Grid
@@ -45,7 +136,9 @@ export function GameShowSection(props: IGameShowSectionProps) {
                     sx={{
                         marginTop: "4vh",
                         alignItems: "stretch",
+                        cursor: "pointer",
                     }}
+                    onClick={() => setOpenGS(true)}
                 >
                     {/* Imagem Principal */}
                     <Grid size={{ xs: 12, md: 7 }} sx={{ display: "flex" }}>
@@ -100,6 +193,22 @@ export function GameShowSection(props: IGameShowSectionProps) {
                         })}
                     </Grid>
 
+                </Grid>
+                <Grid
+                    size={12}
+                    sx={{
+                        display: "flex",
+                        justifyContent: "center",
+                        marginTop: 2,
+                    }}
+                >
+                    <DeBtn
+                        label="Abrir galeria"
+                        variant="contained"
+                        action={() => setOpenGS(true)}
+                        size="small"
+                        layoutBtn="default"
+                    />
                 </Grid>
             </Container>
         </Grid>

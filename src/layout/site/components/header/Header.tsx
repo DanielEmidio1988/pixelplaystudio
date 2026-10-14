@@ -40,14 +40,6 @@ export default function Header() {
       url: routesMap.home,
     },
     {
-      label: "EVENTOS",
-      url: routesMap.home,
-    },
-    {
-      label: "LOJA",
-      url: routesMap.home,
-    },
-    {
       label: "BLOG",
       url: routesMap.home,
     }
@@ -167,17 +159,6 @@ export default function Header() {
           ))}
         </Menu>
 
-        {/* icons */}
-        <Stack direction="row" alignItems="center" gap={3}>
-          <Box sx={{ display: "flex", gap: 2 }}>
-            <IconButton aria-label="Carrinho de compras" sx={{ color: colors.textMuted }}>
-              <ShoppingCartOutlinedIcon fontSize="small" />
-            </IconButton>
-            <IconButton aria-label="Perfil do usuário" sx={{ color: colors.textMuted }}>
-              <PersonOutlineIcon fontSize="small" />
-            </IconButton>
-          </Box>
-        </Stack>
       </Toolbar>
     </AppBar>
   );

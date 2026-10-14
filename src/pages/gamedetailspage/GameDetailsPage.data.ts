@@ -63,6 +63,37 @@ import personCamilleRift from "../../assets/gallery/gamespage/rift/person_camill
 import personCamilleAvatarRift from "../../assets/gallery/gamespage/rift/person_camille_avatar.png";
 import personLucienRift from "../../assets/gallery/gamespage/rift/person_lucien.png";
 import personLucienAvatarRift from "../../assets/gallery/gamespage/rift/person_lucien_avatar.png";
+import history1Rift from "../../assets/gallery/gamespage/rift/history_1.png";
+import history2Rift from "../../assets/gallery/gamespage/rift/history_2.png";
+import history3Rift from "../../assets/gallery/gamespage/rift/history_3.png";
+import history4Rift from "../../assets/gallery/gamespage/rift/history_4.png";
+import history5Rift from "../../assets/gallery/gamespage/rift/history_5.png";
+import gameplay1Rift from "../../assets/gallery/gamespage/rift/gameplay_1.png";
+import gameplay2Rift from "../../assets/gallery/gamespage/rift/gameplay_2.png";
+import gameplay3Rift from "../../assets/gallery/gamespage/rift/gameplay_3.png";
+import gameplay4Rift from "../../assets/gallery/gamespage/rift/gameplay_4.png";
+import gameplay5Rift from "../../assets/gallery/gamespage/rift/gameplay_5.png";
+import bannerLumina from "../../assets/gallery/gamespage/lumina/banner.png";
+import personBarbaroAvatarLumina from "../../assets/gallery/gamespage/lumina/person_barbaro_avatar.png";
+import personBarbaroLumina from "../../assets/gallery/gamespage/lumina/person_barbaro.png";
+import personMagoLumina from "../../assets/gallery/gamespage/lumina/person_mago.png";
+import personMagoAvatarLumina from "../../assets/gallery/gamespage/lumina/person_mago_avatar.png";
+import personLadraoLumina from "../../assets/gallery/gamespage/lumina/person_ladrao.png";
+import personLadraoAvatarLumina from "../../assets/gallery/gamespage/lumina/person_ladrao_avatar.png";
+import personPaladinoLumina from "../../assets/gallery/gamespage/lumina/person_paladino.png";
+import personPaladinoAvatarLumina from "../../assets/gallery/gamespage/lumina/person_paladino_avatar.png";
+import personPatrulheiroLumina from "../../assets/gallery/gamespage/lumina/person_patrulheiro.png";
+import personPatrulheiroAvatarLumina from "../../assets/gallery/gamespage/lumina/person_patrulheiro_avatar.png";
+import history1Lumina from "../../assets/gallery/gamespage/lumina/history_1.png";
+import history2Lumina from "../../assets/gallery/gamespage/lumina/history_2.png";
+import history3Lumina from "../../assets/gallery/gamespage/lumina/history_3.png";
+import history4Lumina from "../../assets/gallery/gamespage/lumina/history_4.png";
+import history5Lumina from "../../assets/gallery/gamespage/lumina/history_5.png";
+import gameplay1Lumina from "../../assets/gallery/gamespage/lumina/gameplay_1.png";
+import gameplay2Lumina from "../../assets/gallery/gamespage/lumina/gameplay_2.png";
+import gameplay3Lumina from "../../assets/gallery/gamespage/lumina/gameplay_3.png";
+import gameplay4Lumina from "../../assets/gallery/gamespage/lumina/gameplay_4.png";
+import gameplay5Lumina from "../../assets/gallery/gamespage/lumina/gameplay_5.png";
 
 export const gamesContent: Record<string, IGameContent> = {
     aethercore: {
@@ -349,19 +380,19 @@ export const gamesContent: Record<string, IGameContent> = {
             titleDescription: "Um mundo além do céu. Infinitas realidades além dele",
             slides: [
                 {
-                    img: gameplay1TNIMG,
+                    img: gameplay1Rift,
                 },
                 {
-                    img: gameplay2TNIMG,
+                    img: gameplay2Rift,
                 },
                 {
-                    img: gameplay3TNIMG,
+                    img: gameplay3Rift,
                 },
                 {
-                    img: gameplay4TNIMG,
+                    img: gameplay4Rift,
                 },
                 {
-                    img: gameplay5TNIMG,
+                    img: gameplay5Rift,
                 }
             ],
         },
@@ -373,27 +404,27 @@ export const gamesContent: Record<string, IGameContent> = {
                 {
                     title: "Tudo mudou no dia em que a Corrupção surgiu",
                     description: "A vida seguia normalmente até que uma força desconhecida desceu do céu e atingiu diferentes regiões do mundo simultaneamente. Pessoas foram tomadas por uma energia misteriosa, transformando-se em criaturas violentas que atacavam tudo ao redor. Em poucas horas, o fenômeno provocou uma crise sem precedentes. Incapaz de explicar o que havia acontecido, a humanidade deu àquela força um nome: Corrupção.",
-                    img: history1TNIMG,
+                    img: history1Rift,
                 },
                 {
                     title: "Para enfrentar o desconhecido, uma nova organização surgiu",
                     description: "Diante de uma ameaça que desafiava tudo o que se conhecia, tornou-se necessário reunir pessoas capazes de investigar e combater os fenômenos sobrenaturais. Assim, o Instituto Paranormal assumiu a missão de conter a Corrupção, estudar suas manifestações e proteger a população. Com o passar do tempo, suas operações se expandiram, dando origem a divisões espalhadas por diferentes regiões do mundo.",
-                    img: history1TNIMG,
+                    img: history2Rift,
                 },
                 {
                     title: "A situação parecia estar sob controle",
                     description: "Até que um estranho fenomeno ocorreu em um colégio. Surge um jovem de 17 anos que carrega uma habilidade que o distingue de qualquer outra pessoa vista até então: a capacidade de absorver a Corrupção sem sofrer a transformação que ela provoca nas demais pessoas.",
-                    img: history1TNIMG,
+                    img: history3Rift,
                 },
                 {
                     title: "Seu passado está ligado a um dos mistérios que cercam o fenômeno",
                     description: "Nem mesmo o Instituto compreende completamente a natureza de seu poder. Agora, ele atua na linha de frente, enfrentando criaturas e participando de operações para conter novas manifestações.",
-                    img: history1TNIMG,
+                    img: history4Rift,
                 },
                 {
                     title: "A verdade pode estar onde ninguém procurou",
                     description: "Determinado a compreender a origem de sua habilidade e os segredos da Corrupção, o jovem começa a se envolver em operações que o levam para além de sua região. Em outras divisões do Instituto, ele conhece novos agentes, descobre diferentes maneiras de enfrentar o fenômeno e encontra pistas que conectam incidentes aparentemente isolados. Mas, quanto mais se aproxima das respostas, mais evidente se torna que a Corrupção esconde algo que permaneceu desconhecido desde o primeiro dia.",
-                    img: history1TNIMG,
+                    img: history5Rift,
                 },
             ],
         },
@@ -462,6 +493,122 @@ export const gamesContent: Record<string, IGameContent> = {
                 description: "Um dos guerreiros mais respeitados da divisão Phantom, Lucien Moreau é um vampiro cuja habilidade de absorver a Corrupção o tornou uma presença indispensável nas operações do Instituto Paranormal. Elegante e imperturbável, enfrenta ameaças que poucos agentes ousariam desafiar, combinando força, precisão e uma mente capaz de encontrar oportunidades mesmo nas situações mais desesperadoras. Para Lucien, nenhum inimigo é invencível — apenas um problema que ainda não foi resolvido.",
             },
         ]
-    }
+    },
+    lumina: {
+        heroBanner: {
+            img: bannerLumina,
+            eyebrow: "RPG DE FANTASIA",
+            title: "Lumina",
+            description: "Encare grandes desafios em uma jornada para derrotar o Rei Arqui Dêmonio.",
+            colorAction: "...",
+            action: [
+                {
+                    label: "Jogue agora",
+                    action: () => { }
+                }
+            ]
+        },
+        gamePreviewSlides: {
+            title: "Arquivo",
+            titleAccent: "visual",
+            titleDescription: "Explore os arredores de Aethercore seus segredos",
+            slides: [
+                {
+                    img: gameplay1Lumina,
+                },
+                {
+                    img: gameplay2Lumina,
+                },
+                {
+                    img: gameplay3Lumina,
+                },
+                {
+                    img: gameplay4Lumina,
+                },
+                {
+                    img: gameplay5Lumina,
+                }
+            ],
+        },
+        historyGame: {
+            title: "História do",
+            titleAccent: "Jogo",
+            subtitle: "Talvez um herói não seja alguém escolhido pelo destino — talvez seja alguém que decide não abandoná-lo",
+            sections: [
+                {
+                    title: "Um mundo cheio de maravilhas",
+                    description: "Em um mundo de vastos campos, florestas encantadas e reinos que parecem saídos dos contos de fadas, existem histórias sobre heróis capazes de realizar feitos extraordinários. Mas, para Lumina, essas histórias sempre pertenceram aos outros. Sem uma classe, sem poderes especiais e sem qualquer título de herói, ele é apenas um jovem aventureiro com uma mochila nas costas e uma curiosidade maior do que o próprio mundo. Tudo o que deseja é conhecer os lugares sobre os quais ouviu tantas histórias. Até que uma delas muda o rumo de sua vida.",
+                    img: history1Lumina,
+                },
+                {
+                    title: "A sombra do Rei Arqui Demônio",
+                    description: "Uma antiga ameaça volta a despertar. Das terras esquecidas além das fronteiras conhecidas, surgem sinais da influência do Rei Arquidemonio, uma entidade temida há gerações e associada a lendas sobre a queda de antigos reinos. Criaturas hostis começam a aparecer, caminhos antes seguros tornam-se perigosos e uma sombra inquietante se espalha por lugares que jamais conheceram a guerra. Enquanto muitos procuram abrigo, Lumina testemunha as consequências dessa ameaça de perto. Pela primeira vez, as histórias que ouvia quando criança deixam de parecer tão distantes — e ignorá-las já não é uma opção.",
+                    img: history2Lumina,
+                },
+                {
+                    title: "A jornada de um aventureiro sem classe",
+                    description: "Determinado a impedir que a escuridão avance, Lumina deixa para trás tudo aquilo que conhece e parte em uma jornada sem saber o que encontrará pelo caminho. Ele não pertence a uma guilda lendária, não recebeu treinamento de um mestre famoso e sequer possui uma classe que determine seu destino. Ainda assim, segue em frente. Entre trilhas esquecidas, ruínas antigas e encontros inesperados, Lumina descobre que coragem não é a ausência do medo, mas a decisão de continuar mesmo quando o caminho parece impossível. E cada passo o aproxima de um mundo muito maior do que imaginava.",
+                    img: history3Lumina,
+                },
+                {
+                    title: "Um mundo de caminhos e possibilidades",
+                    description: "Ao cruzar fronteiras e visitar terras muito diferentes entre si, Lumina conhece povos com costumes próprios, aventureiros que escolheram caminhos distintos e pessoas que guardam suas próprias razões para lutar. Guerreiros protegem suas cidades, magos estudam forças misteriosas e exploradores se aventuram onde poucos ousam chegar. Embora não tenha uma especialidade, Lumina aprende observando aqueles que encontra e descobre que existem muitas maneiras de enfrentar um desafio. Cada região traz novos perigos, amizades e oportunidades — e, aos poucos, sua jornada deixa de ser apenas uma busca pessoal.",
+                    img: history4Lumina,
+                },
+                {
+                    title: "As lendas escondem a verdade",
+                    description: "Nas profundezas de lugares esquecidos, Lumina encontra vestígios de uma era que poucos ainda se lembram: monumentos destruídos, inscrições indecifráveis e relatos antigos sobre o Rei Arquidemonio. As histórias que pareciam explicar sua origem começam a entrar em contradição, revelando que a ameaça pode estar ligada a acontecimentos muito mais antigos do que as lendas sugerem. Por que o Rei Arquidemonio voltou agora? O que aconteceu na primeira vez em que seu poder ameaçou o mundo? Sem perceber, Lumina passa a reunir peças de um quebra-cabeça que poderá mudar tudo o que se acredita sobre aquela antiga ameaça.",
+                    img: history5Lumina,
+                },
+            ],
+        },
+        persons: [
+            {
+                image: personBarbaroLumina,
+                avatar: personBarbaroAvatarLumina,
+                name: "Barbaro",
+                class: "Barbaro",
+                rarity: 5,
+                element: "Barbaro",
+                description: "O Bárbaro enfrenta os perigos de frente, confiando na própria força para abrir caminho entre seus adversários. Seus golpes pesados são capazes de abalar até os inimigos mais resistentes, enquanto seu espírito indomável o mantém em combate mesmo nas situações mais difíceis. Um caminho para aventureiros que preferem resolver os problemas com coragem, vigor e força bruta.",
+            },
+            {
+                image: personMagoLumina,
+                avatar: personMagoAvatarLumina,
+                name: "Mago",
+                class: "Mago",
+                rarity: 5,
+                element: "Mago",
+                description: "O Mago canaliza forças arcanas para transformar o campo de batalha em um verdadeiro espetáculo de magia. Especialista em feitiços de longo alcance e ataques que atingem múltiplos inimigos, utiliza seu conhecimento para explorar fraquezas e controlar confrontos. Um caminho para aventureiros que preferem superar seus adversários com inteligência, precisão e poder mágico.",
+            },
+            {
+                image: personLadraoLumina,
+                avatar: personLadraoAvatarLumina,
+                name: "Ladrão",
+                class: "Ladrão",
+                rarity: 5,
+                element: "Ladrão",
+                description: "Ágil, astuto e imprevisível, o Ladrão encontra oportunidades onde outros enxergam obstáculos. Com movimentos rápidos, ataques precisos e uma habilidade natural para explorar brechas, consegue surpreender adversários antes que tenham tempo de reagir. Um caminho para aventureiros que valorizam velocidade, estratégia e liberdade de movimento.",
+            },
+            {
+                image: personPaladinoLumina,
+                avatar: personPaladinoAvatarLumina,
+                name: "Paladino",
+                class: "Paladino",
+                rarity: 5,
+                element: "Paladino",
+                description: "O Paladino combina habilidade marcial e poder sagrado para proteger aqueles que lutam ao seu lado. Resistente e determinado, utiliza sua defesa para suportar ataques devastadores e suas bênçãos para manter o grupo firme diante do perigo. Um caminho para aventureiros que encontram sua maior força na proteção dos outros.",
+            },
+            {
+                image: personPatrulheiroLumina,
+                avatar: personPatrulheiroAvatarLumina,
+                name: "Patrulheiro",
+                class: "Patrulheiro",
+                rarity: 5,
+                element: "Patrulheiro",
+                description: "Mestre da exploração e do combate à distância, o Patrulheiro conhece os segredos dos caminhos selvagens e sabe como transformar o terreno em vantagem. Com disparos precisos, armadilhas e grande mobilidade, mantém seus adversários sob pressão sem precisar enfrentá-los diretamente. Um caminho para aventureiros atentos, independentes e difíceis de surpreender.",
+            },
+        ]
+    },
 }
 

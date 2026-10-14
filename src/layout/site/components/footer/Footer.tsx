@@ -8,7 +8,6 @@ import { FooterLinkList } from "./FooterLinkList";
 import { SocialIconLink } from "./SocialIconLink";
 import { DeBtn } from "../../../../components/partials/debtn/DeBtn";
 
-const shopLinks = ["Ofertas Diárias", "Probabilidades", "Troca de Itens", "Eventos Ativos"];
 const supportLinks = ["Central de Ajuda", "Problemas de Compra", "Política de Privacidade", "Termos de Serviço"];
 
 const socialLinks = [
@@ -59,7 +58,7 @@ export default function Footer() {
 
       <Container maxWidth="xl" sx={{ px: { xs: 3, md: 6 } }}>
         <Grid container size={12} spacing={8}>
-          <Grid size={{xs: 12, md: 3 }}>
+          <Grid size={{xs: 12, md: 4 }}>
             <Stack gap={3}>
               <Typography
                 variant="h4"
@@ -83,15 +82,11 @@ export default function Footer() {
             </Stack>
           </Grid>
 
-          <Grid size={{xs: 12, md: 3 }}>
-            <FooterLinkList heading="Loja" links={shopLinks} />
-          </Grid>
-
-          <Grid size={{xs: 12, md: 3 }}>
+          <Grid size={{xs: 12, md: 4 }}>
             <FooterLinkList heading="Suporte" links={supportLinks} />
           </Grid>
 
-          <Grid size={{xs: 12, md: 3 }}>
+          <Grid size={{xs: 12, md: 4 }}>
             <Stack gap={4}>
               <Typography variant="h6" sx={{ color: colors.textPrimary }}>
                 Idioma

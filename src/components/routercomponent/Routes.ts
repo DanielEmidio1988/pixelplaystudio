@@ -10,9 +10,8 @@ export const routesMap = {
     home: "/",
     games: "/nossos-jogos",
     gameDetails: "/nossos-jogos/:gameId",
-    about: "/sobre-nos",
-    loja: "/loja",
     blog: "/blog",
+    blogNotice: "/blog/:blogId",
 }
 
 export const validGames = [

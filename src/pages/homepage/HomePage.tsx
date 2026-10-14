@@ -9,6 +9,7 @@ import { IBannerItem } from "../../components/partials/deherobanner/DeHeroBanner
 import heroBackgroundAethercore from "../../assets/gallery/homepage/herobannerhome_aethercore.png";
 import heroBackgroundTwilightNexus from "../../assets/gallery/homepage/herobannerhome_twilightnexus.png";
 import heroBackgroundRift from "../../assets/gallery/homepage/herobannerhome_rift.png";
+import heroBackgroundLumina from "../../assets/gallery/homepage/herobannerhome_Lumina.png";
 import { useNavigate } from "react-router-dom";
 
 import { PageGame } from "../gamedetailspage/GameDetailsPage.types";
@@ -62,6 +63,23 @@ export function HomePage() {
                 },
                 {
                     action: () => navigation(`${routesMap.games}/${PageGame.rift}`),
+                    label: "Saiba mais",
+                },
+            ],
+        },
+        {
+            img: heroBackgroundLumina,
+            eyebrow: "Atualização: O Chhamado das Feras",
+            title: "LUMINA",
+            subtitle: "v4.6",
+            description: "Uma nova força atende ao chamado! Domine a classe Invocador, convoque criaturas extraordinárias e enfrente o exército de um dos temidos comandantes do Rei Arquidemonio.",
+            action: [
+                {
+                    action: () => navigation(`${routesMap.games}/${PageGame.lumina}`),
+                    label: "Jogar agora",
+                },
+                {
+                    action: () => navigation(`${routesMap.games}/${PageGame.lumina}`),
                     label: "Saiba mais",
                 },
             ],

@@ -21,8 +21,6 @@ import {
     IDeHeroBannerProps,
 } from "./DeHeroBanner.types";
 
-
-
 function DeHeroBannerItem({
     banner,
 }: {
