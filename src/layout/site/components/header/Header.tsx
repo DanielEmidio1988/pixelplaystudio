@@ -37,11 +37,11 @@ export default function Header() {
     },
     {
       label: "SOBRE",
-      url: routesMap.home,
+      url: routesMap.about,
     },
     {
       label: "BLOG",
-      url: routesMap.home,
+      url: routesMap.blog,
     }
   ]
 
