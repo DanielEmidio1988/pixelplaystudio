@@ -7,6 +7,7 @@ import { useNavigate } from "react-router-dom";
 
 import { PageGame } from "../gamedetailspage/GameDetailsPage.types";
 import { routesMap } from "../../components/routercomponent/Routes";
+import { IntroSection } from "./components/introsection/IntroSection";
 
 export function AboutPage() {
 
@@ -25,6 +26,9 @@ export function AboutPage() {
         <Grid component="main" container size={12}>
             <DeHeroBanner
                 banners={banners}
+            />
+            <IntroSection 
+                
             />
         </Grid>
     );
