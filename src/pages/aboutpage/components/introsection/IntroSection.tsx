@@ -33,7 +33,7 @@ export function IntroSection() {
             container
             size={12}
             sx={{
-                padding: "20px 0",
+                padding: "40px 0",
                 position: "relative",
             }}
         >

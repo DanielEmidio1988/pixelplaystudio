@@ -10,7 +10,7 @@ export function IntroSectionCards(props: IIntroSectionCardProps) {
                     <Grid
                         size={6}
                         sx={{
-                            backgroundColor: colors.border,
+                            backgroundColor: colors.surface,
                             borderRadius: "16px",
                             display: "flex",
                             flexDirection: "column",

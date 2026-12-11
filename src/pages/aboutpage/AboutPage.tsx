@@ -8,6 +8,7 @@ import { useNavigate } from "react-router-dom";
 import { PageGame } from "../gamedetailspage/GameDetailsPage.types";
 import { routesMap } from "../../components/routercomponent/Routes";
 import { IntroSection } from "./components/introsection/IntroSection";
+import { MVVSection } from "./components/mvvsection/MVVSection";
 
 export function AboutPage() {
 
@@ -30,6 +31,7 @@ export function AboutPage() {
             <IntroSection 
                 
             />
+            <MVVSection />
         </Grid>
     );
 };
