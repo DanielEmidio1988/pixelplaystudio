@@ -9,7 +9,7 @@ import { IBannerItem } from "../../components/partials/deherobanner/DeHeroBanner
 import heroBackgroundAethercore from "../../assets/gallery/homepage/herobannerhome_aethercore.png";
 import heroBackgroundTwilightNexus from "../../assets/gallery/homepage/herobannerhome_twilightnexus.png";
 import heroBackgroundRift from "../../assets/gallery/homepage/herobannerhome_rift.png";
-import heroBackgroundLumina from "../../assets/gallery/homepage/herobannerhome_Lumina.png";
+import heroBackgroundLumina from "../../assets/gallery/homepage/herobannerhome_lumina.png";
 import { useNavigate } from "react-router-dom";
 
 import { PageGame } from "../gamedetailspage/GameDetailsPage.types";
@@ -69,7 +69,7 @@ export function HomePage() {
         },
         {
             img: heroBackgroundLumina,
-            eyebrow: "Atualização: O Chhamado das Feras",
+            eyebrow: "Atualização: O Chamado das Feras",
             title: "LUMINA",
             subtitle: "v4.6",
             description: "Uma nova força atende ao chamado! Domine a classe Invocador, convoque criaturas extraordinárias e enfrente o exército de um dos temidos comandantes do Rei Arquidemonio.",
