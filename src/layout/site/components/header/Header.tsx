@@ -1,9 +1,6 @@
-import ShoppingCartOutlinedIcon from "@mui/icons-material/ShoppingCartOutlined";
-import PersonOutlineIcon from "@mui/icons-material/PersonOutline";
 import MenuIcon from "@mui/icons-material/Menu";
 import {
   AppBar,
-  Box,
   IconButton,
   Menu,
   MenuItem,

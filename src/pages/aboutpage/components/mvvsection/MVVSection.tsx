@@ -4,7 +4,6 @@ import { IMVVInfo } from "./MVVSection.types";
 import MissionIcon from "../../../../assets/gallery/aboutpage/IconMission.svg";
 import VisionIcon from "../../../../assets/gallery/aboutpage/IconVision.svg";
 import ValueIcon from "../../../../assets/gallery/aboutpage/IconValue.svg";
-import React from "react";
 
 export function MVVSection() {
     const mvvInfos: IMVVInfo[] = [
